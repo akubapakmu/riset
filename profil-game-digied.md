@@ -27,4 +27,4 @@ Ketiganya merupakan mode di dalam **Kuis Kelas**, sehingga tercatat sebagai satu
 
 ## Daftar 83 permainan dan simulasi
 
-[Cari permainan di tabel katalog](katalog-permainan.md) · [Buka rincian, alur, dan usulan asesmen untuk 83 judul](rincian-permainan.md)
+[Cari permainan di indeks 83 judul DigiEd](katalog-permainan.md) · [Buka pustaka gabungan aktivitas IFP](rincian-permainan.md)

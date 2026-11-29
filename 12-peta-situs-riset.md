@@ -12,13 +12,25 @@ Temukan situs asal, bagian yang dipelajari, dan bab yang memakai temuan tersebut
 | [SiTuntas](https://situntas.id/) | Data Induk, 17 modul, prasyarat pemakaian, alur data, dan catatan rilis. | [Telaah fondasi dan 17 modul](profil-situntas.md#fondasi-dan-17-modul) · [Alur antarmodul](profil-situntas.md#alur-antarmodul-dan-kanal-bantuan) |
 | [Jurnale](https://jurnale.id/?s=1) | Jurnal mengajar, presensi, penilaian, dan supervisi. | [Profil, paket, dan panduan pemakaian](profil-jurnale.md) |
 
+## Sumber pustaka aktivitas IFP
+
+| Situs sumber | Bagian yang dipelajari | Temuan di panduan |
+|---|---|---|
+| [Papan Interaktif](https://papaninteraktif.com/) | Kartu Umum dan Junior, uraian permainan, media visual dan Jurnal Guru. | [Cara kerja Papan Interaktif](telaah-platform-ifp.md#papan-interaktif-dan-almaira) |
+| [Cakrawala IFP](https://cakrawalaifp.com/id) | Game, lab, worksheet, aksesibilitas, kelas berkode dan fitur guru. | [Cara kerja Cakrawala](telaah-platform-ifp.md#cakrawala-ifp) |
+| [Almaira Studio](https://www.almairastudio.id/ifp) | Lima kartu, perangkat dan pratinjau permainan. | [Cara kerja Almaira](telaah-platform-ifp.md#papan-interaktif-dan-almaira) |
+| [Kipin IFP](https://www.kipin.id/ifp/) | Paket PAUD, SD, Android dan Hisense, isi luring, visual produk serta gim estafet. | [Cara kerja Kipin](telaah-platform-ifp.md#kipin-ifp) |
+| [Goodedia IFP](https://ifp.goodedia.com/index.php) | Katalog media, topik, pratinjau dan deskripsi jenis aktivitas. | [Cara kerja Goodedia](telaah-platform-ifp.md#goodedia-ifp) |
+| [PID Edugame](https://edupid.id/?page=katalog) | Karya guru, media web, sumber embed dan penelusuran ulang tautan. | [Cara kerja PID Edugame](telaah-platform-ifp.md#pid-edugame) |
+
+[Buka pustaka gabungan ketujuh sumber termasuk Game DigiEd](rincian-permainan.md).
+
 ## Situs pembanding dalam bab tematik
 
 | Situs sumber | Bagian yang dipelajari | Temuan di panduan |
 |---|---|---|
 | [Wayground](https://help.wayground.com/support/solutions/articles/158000404058-reports-on-wayground) | Laporan per peserta dan butir, ketepatan jawaban, dan Paper Mode. | [Pembanding asesmen dari game](14-game-ifp-dan-asesmen.md#pembanding-yang-menunjukkan-cara-lain) |
 | [Wordwall](https://wordwall.net/features) | Templat dan aktivitas yang bisa dicetak atau diberikan sebagai tugas. | [Pembanding pasar](02-peta-pasar-dan-pesaing.md#produk-yang-sudah-dapat-dipilih-sekolah) |
-| [Papan Interaktif](https://papaninteraktif.com/) | Katalog permainan untuk layar kelas. | [Pembanding pasar](02-peta-pasar-dan-pesaing.md#produk-yang-sudah-dapat-dipilih-sekolah) |
 | [kuguru](https://kuguru.id/pricing) | Jurnal, presensi, pusat penilaian, dan paket untuk guru. | [Pembanding pasar](02-peta-pasar-dan-pesaing.md#produk-yang-sudah-dapat-dipilih-sekolah) |
 | [Seqolah](https://www.seqolah.com/ai) | Paket perangkat ajar dan asesmen guru serta supervisi kepala sekolah. | [Pembanding pasar](02-peta-pasar-dan-pesaing.md#produk-yang-sudah-dapat-dipilih-sekolah) |
 | [GuruInovatif](https://guruinovatif.id/modul-generator) | Generator modul, lembar kerja, dan rubrik untuk satu pertemuan. | [Pembanding pasar](02-peta-pasar-dan-pesaing.md#produk-yang-sudah-dapat-dipilih-sekolah) |

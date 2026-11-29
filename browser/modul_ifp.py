@@ -8,7 +8,7 @@ from bs4 import BeautifulSoup
 
 
 def definition_list(entries):
-    return "<dl>" + "".join(f"<dt>{escape(label)}</dt><dd>{escape(value)}</dd>" for label, value in entries) + "</dl>"
+    return "<dl>" + "".join(f"<div><dt>{escape(label)}</dt><dd>{escape(value)}</dd></div>" for label, value in entries) + "</dl>"
 
 
 def render_reference(record, sources, digied):
@@ -53,6 +53,10 @@ def render_reference(record, sources, digied):
         href = escape(source["url"])
         proof = escape(source["status"])
         source_links.append(f'<li><a href="{href}">{source_label} · {alias}</a><small>{proof}</small></li>')
+    for related in record.get("tautan_tambahan", []):
+        href = escape(related["url"])
+        label = escape(related["nama"])
+        source_links.append(f'<li><a href="{href}">{label}</a></li>')
     links_html = "".join(source_links)
     return (f'<details class="ifp-reference" id="{escape(record["id"])}" {attrs}>'
             f'<summary><strong>{escape(record["nama"])}</strong><small>{escape(metadata)}</small></summary>'
@@ -78,6 +82,8 @@ def render_library(doc, root):
             if link["id"] not in sources or urlsplit(link["url"]).scheme not in ("https", "http"):
                 raise ValueError(f'Sumber tidak valid untuk {row["id"]}')
             counts[link["id"]] += 1
+        if any(urlsplit(link["url"]).scheme != "https" for link in row.get("tautan_tambahan", [])):
+            raise ValueError(f'Tautan tambahan tidak valid untuk {row["id"]}')
         groups[row["konsep"]].append(row)
 
     filters = doc.find(id="ifp-sumber")
@@ -94,15 +100,22 @@ def render_library(doc, root):
     overview.append('</ul>')
     insert_nodes(doc.find(id="ringkasan-pustaka-ifp"), "".join(overview))
 
+    format_order = {label: index for index, label in enumerate((
+        "Permainan", "Simulasi", "Laboratorium", "Media interaktif", "Alat kelas", "Paket konten",
+        "Bahan baca/tonton", "Lembar kerja", "Panduan guru", "Rujukan platform",
+    ))}
     cards = []
-    for key, variants in groups.items():
-        concept = concepts[key]
+    for key, concept in concepts.items():
+        variants = groups[key]
+        if not variants:
+            continue
         name, family = escape(concept["nama"]), escape(concept["jenis"])
         method = definition_list((label, concept[field]) for label, field in (
             ("Alur kegiatan", "alur"), ("Ilustrasi atau tampilan", "ilustrasi"),
             ("Bukti yang dicatat", "bukti"), ("Adaptasi untuk kelas", "alih"),
         ))
-        entries = "".join(render_reference(row, sources, digied) for row in variants)
+        ordered = sorted(variants, key=lambda row: format_order.get(row["bentuk"], len(format_order)))
+        entries = "".join(render_reference(row, sources, digied) for row in ordered)
         cards.append(f'<details class="module-detail ifp-concept" id="konsep-{escape(key)}" data-kelompok="{family}">'
                      f'<summary><strong>{name}</strong><small>{family} · <span data-ifp-count>{len(variants)}</span> rujukan</small></summary>'
                      f'<div class="ifp-method">{method}</div><div class="ifp-variants">'

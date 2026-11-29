@@ -3,7 +3,7 @@ Audit Game DigiEd untuk SD dan MI · 28 November 2026
 
 **Game IFP yang diperiksa punya muatan belajar dengan kedalaman yang berbeda.** Ada latihan hitung, eksplorasi konsep, simulasi, teka-teki, dan kuis dari soal guru. Hubungan paling jelas di situs adalah **materi, kelas, dan cara bermain**. Pada sampel ini, halaman publik belum memperlihatkan pemetaan hingga **CP resmi → TP dalam ATP sekolah → bukti per murid → tindak lanjut antarsesi**. Peluang SIGRAK ada pada rangkaian kerja guru tersebut. [Katalog Game DigiEd](https://game.digitaleducation.id/)
 
-[Rancangan penyimpanan dan simulasi SIGRAK](rancangan-bukti-belajar-game.md) · [Buka 83 profil permainan](rincian-permainan.md) · [Buka tabel katalog](katalog-permainan.md)
+[Rancangan penyimpanan dan simulasi SIGRAK](rancangan-bukti-belajar-game.md) · [Buka pustaka gabungan aktivitas IFP](rincian-permainan.md) · [Buka 83 judul Game DigiEd](katalog-permainan.md)
 
 ## Apa yang diperiksa
 

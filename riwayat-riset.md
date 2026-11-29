@@ -15,6 +15,8 @@ Pendalaman berikutnya memeriksa [hubungan tujuh game IFP dengan kurikulum dan as
 
 Katalog kemudian dilengkapi [83 profil permainan](rincian-permainan.md). Setiap profil merangkum petunjuk publik dan memberi contoh tujuan, bukti, serta tindak lanjut yang dapat dicoba guru.
 
+Pendataan enam platform tambahan menghasilkan [pustaka gabungan aktivitas IFP](rincian-permainan.md) dan [telaah perbandingan](telaah-platform-ifp.md). Nama konsep mengikuti tindakan belajar. Sematan dari sumber lain dapat ditelusuri melalui rujukan yang digabungkan.
+
 Tahap persiapan kunjungan merapikan wawancara menurut peran dan tema. [Panduan riset lapangan](15-panduan-riset-lapangan.md) menautkan instrumen, skenario uji tugas, dan lembar catatan yang bisa dicetak atau diisi di browser.
 
 Penelusuran nasional menambahkan [contoh penerapan KOSP pada 2026](16-kosp-terapan-indonesia-2026.md) dan [indeks dokumen resmi SD serta SMP](indeks-dokumen-kosp-2026.md).

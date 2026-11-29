@@ -210,18 +210,6 @@
       "uraian": "Jurnal, presensi, penilaian, paket dan petunjuk supervisi."
     },
     {
-      "id": "katalog-permainan",
-      "berkas": "katalog-permainan.md",
-      "alamat": "katalog-permainan.html",
-      "judul": "Indeks Game DigiEd",
-      "topik": "game",
-      "jenis": "katalog",
-      "skrip": "catalog.js",
-      "sumber": "https://game.digitaleducation.id/#game",
-      "diperiksa": "29 November 2026",
-      "uraian": "Cari judul, jenjang, materi, atau mode main, lalu buka rincian setiap permainan."
-    },
-    {
       "id": "rincian-permainan",
       "berkas": "rincian-permainan.md",
       "alamat": "rincian-permainan.html",
@@ -241,6 +229,18 @@
       "jenis": "profil",
       "diperiksa": "29 November 2026",
       "uraian": "Tujuh platform, metode penggabungan, contoh ilustrasi publik, alur kelas, data, dan peluang SIGRAK."
+    },
+    {
+      "id": "katalog-permainan",
+      "berkas": "katalog-permainan.md",
+      "alamat": "katalog-permainan.html",
+      "judul": "Indeks Game DigiEd",
+      "topik": "game",
+      "jenis": "katalog",
+      "skrip": "catalog.js",
+      "sumber": "https://game.digitaleducation.id/#game",
+      "diperiksa": "29 November 2026",
+      "uraian": "Lacak 83 judul asal Game DigiEd dan buka profilnya dalam pustaka gabungan."
     },
     {
       "id": "tarik-tambang-matematika",

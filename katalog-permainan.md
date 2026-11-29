@@ -1,7 +1,7 @@
-# Katalog permainan
+# Indeks judul Game DigiEd
 83 judul Game DigiEd
 
-Saring menurut jenjang atau materi, lalu klik nama permainan untuk membuka profilnya. Setiap profil berisi pengaturan, tindakan pemain, aturan hasil, contoh tujuan belajar, dan data yang bisa dicatat guru. Tarik Tambang Matematika dan Kuis Kelas juga punya analisis alur tersendiri. [Jelajahi semua profil](rincian-permainan.md) · [Katalog Game DigiEd](https://game.digitaleducation.id/#game)
+Saring menurut jenjang atau materi, lalu klik judul untuk membuka profil di pustaka gabungan. Profil memuat pengaturan, tindakan pemain, hasil, contoh tujuan belajar, dan data yang bisa dicatat guru. Tarik Tambang Matematika dan Kuis Kelas juga punya analisis alur tersendiri. [Pustaka gabungan aktivitas IFP](rincian-permainan.md) · [Katalog resmi Game DigiEd](https://game.digitaleducation.id/#game)
 
 Untuk memilih permainan sebagai bahan asesmen, buka [audit materi, CP, dan hasil tujuh permainan](14-game-ifp-dan-asesmen.md) serta [simulasi menyimpan bukti belajar](rancangan-bukti-belajar-game.md).
 
