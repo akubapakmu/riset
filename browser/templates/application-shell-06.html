@@ -1,0 +1,25 @@
+<!-- Adaptasi HTML statis dari Shadcn Studio / application-shell-06 (registry/base). -->
+<div class="studio-layout">
+  <aside id="sidebar" class="side" aria-label="Navigasi bab" data-slot="sidebar">
+    <button type="button" class="drawer-close" id="drawer-close">Tutup daftar bab</button>
+    <a class="workspace-link" href="index.html"><span class="book-mark" aria-hidden="true"></span><span><strong>SIGRAK</strong><small>Panduan riset SD/MI</small></span></a>
+    <details id="chapters" open><summary>Daftar bab</summary><nav aria-label="Seluruh laporan">$sidebar</nav></details>
+  </aside>
+  <div class="studio-inset" data-slot="sidebar-inset">
+    <header class="studio-header"><div class="bar">
+      <div class="mast"><button type="button" id="desktop-nav" aria-expanded="true" aria-controls="sidebar" title="Tutup daftar bab" aria-label="Tutup daftar bab"><span class="panel-icon" aria-hidden="true"></span></button><a class="studio-home" href="index.html">SIGRAK</a><span class="studio-context">Panduan riset</span></div>
+      <div class="searchbox"><label class="sr-only" for="search">Cari di panduan</label><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Cari di panduan" autocomplete="off" aria-controls="results" aria-keyshortcuts="Control+K Meta+K"><kbd aria-hidden="true">Ctrl K</kbd></div>
+    </div></header>
+    <main id="isi">
+      <section id="results" class="results" hidden><h2>Hasil pencarian</h2><p id="count" role="status"></p><ul id="matches"></ul><button id="close-search" type="button">Tutup hasil</button></section>
+      <nav class="crumbs" aria-label="Jejak navigasi"><a href="index.html">Panduan SIGRAK</a><span aria-hidden="true">/</span>$breadcrumb<span>$name</span></nav>
+      <div class="reading-grid">
+        <div class="hero"><h1>$title</h1>$intro<div class="actions"><span>$metadata</span><div class="page-tools">$source<button type="button" id="print">Cetak halaman</button></div></div></div>
+        <details class="toc" id="page-outline"><summary>Isi halaman</summary><nav aria-label="Bagian halaman">$toc</nav></details>
+        <div class="reading-body">$start
+          <article>$article</article><nav class="endnav" aria-label="Urutan baca">$neighbors</nav>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
