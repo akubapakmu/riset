@@ -1,1 +1,7 @@
+/browser/
+/.browser-build-*/
+/local/
+/node_modules/
+/.venv/
+/.wrangler/
 __pycache__/

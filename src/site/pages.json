@@ -1,0 +1,431 @@
+{
+  "topik": {
+    "riset": "Riset pasar",
+    "game": "Katalog permainan",
+    "rancangan": "Alur dan rancangan SIGRAK",
+    "praktik": "Praktik sekolah dan kebijakan",
+    "kurikulum": "Kurikulum SD dan MI",
+    "sumber": "Situs yang diteliti",
+    "lapangan": "Riset lapangan"
+  },
+  "mulai": [
+    {
+      "id": "rincian-permainan",
+      "judul": "Jelajahi pustaka aktivitas IFP",
+      "uraian": "Bandingkan mekanik, media, dan contoh aktivitas dari tujuh platform."
+    },
+    {
+      "id": "peta-situs-riset",
+      "judul": "Jelajahi situs yang diteliti",
+      "uraian": "Temukan situs sumber, bagian yang dipelajari, dan temuan terkait."
+    },
+    {
+      "id": "peta-alur-dan-simulasi",
+      "judul": "Lihat rancangan fitur",
+      "uraian": "Jelajahi peta konsep, alur kerja, dan simulasi."
+    },
+    {
+      "id": "game-ifp-dan-asesmen",
+      "judul": "Nilai hasil game IFP",
+      "uraian": "Bandingkan tujuh game dan coba alur bukti belajar di SIGRAK."
+    },
+    {
+      "id": "panduan-riset-lapangan",
+      "judul": "Siapkan kunjungan lapangan",
+      "uraian": "Pilih panduan wawancara, tugas observasi, dan lembar catatan."
+    }
+  ],
+  "halaman": [
+    {
+      "id": "ringkasan",
+      "berkas": "chapters/00-ringkasan.md",
+      "alamat": "index.html",
+      "judul": "Ringkasan",
+      "jenis": "beranda"
+    },
+    {
+      "id": "produk-dan-pembeli",
+      "berkas": "chapters/01-produk-dan-pembeli.md",
+      "alamat": "01-produk-dan-pembeli.html",
+      "judul": "Produk dan pembeli",
+      "topik": "riset",
+      "jenis": "riset",
+      "tahap": 1,
+      "uraian": "Masukan pemilik, pengguna sasaran, dan harga rancangan."
+    },
+    {
+      "id": "peta-pasar-dan-pesaing",
+      "berkas": "chapters/02-peta-pasar-dan-pesaing.md",
+      "alamat": "02-peta-pasar-dan-pesaing.html",
+      "judul": "Pasar dan pesaing",
+      "topik": "riset",
+      "jenis": "riset",
+      "tahap": 2,
+      "uraian": "Ukuran pasar SD/MI dan pembanding di Kudus serta Indonesia."
+    },
+    {
+      "id": "celah-inovasi-dan-pengujian",
+      "berkas": "chapters/03-celah-inovasi-dan-pengujian.md",
+      "alamat": "03-celah-inovasi-dan-pengujian.html",
+      "judul": "Celah inovasi",
+      "topik": "riset",
+      "jenis": "riset",
+      "tahap": 3,
+      "uraian": "Peluang produk, model bagi pengawas, dan cara menguji."
+    },
+    {
+      "id": "dari-ide-ke-pembelajaran",
+      "berkas": "chapters/04-dari-ide-ke-pembelajaran.md",
+      "alamat": "04-dari-ide-ke-pembelajaran.html",
+      "judul": "Dari ide ke pembelajaran",
+      "topik": "rancangan",
+      "jenis": "rancangan",
+      "tahap": 4,
+      "uraian": "Contoh merancang satu pertemuan dan menilai penerapannya."
+    },
+    {
+      "id": "keputusan-guru-di-kelas",
+      "berkas": "chapters/05-keputusan-guru-di-kelas.md",
+      "alamat": "05-keputusan-guru-di-kelas.html",
+      "judul": "Keputusan guru di kelas",
+      "topik": "rancangan",
+      "jenis": "rancangan",
+      "tahap": 5,
+      "uraian": "Keputusan guru saat mengajar, latihan, jurnal, dan target belajar."
+    },
+    {
+      "id": "studi-dan-praktik-sekolah",
+      "berkas": "chapters/06-studi-dan-praktik-sekolah.md",
+      "alamat": "06-studi-dan-praktik-sekolah.html",
+      "judul": "Studi sekolah",
+      "topik": "praktik",
+      "jenis": "riset",
+      "tahap": 6,
+      "uraian": "Temuan dari sebelas studi dan kemungkinan adaptasi."
+    },
+    {
+      "id": "aturan-dan-kewenangan",
+      "berkas": "chapters/07-aturan-dan-kewenangan.md",
+      "alamat": "07-aturan-dan-kewenangan.html",
+      "judul": "Aturan dan kewenangan",
+      "topik": "praktik",
+      "jenis": "riset",
+      "tahap": 7,
+      "uraian": "Komite, pembiayaan, data, kurikulum, dan rapor resmi."
+    },
+    {
+      "id": "adaptasi-fitur-dan-pilot",
+      "berkas": "chapters/08-adaptasi-fitur-dan-pilot.md",
+      "alamat": "08-adaptasi-fitur-dan-pilot.html",
+      "judul": "Adaptasi fitur dan pilot",
+      "topik": "rancangan",
+      "jenis": "rancangan",
+      "tahap": 8,
+      "uraian": "Templat, pemeriksaan pekerjaan, dan uji sekolah."
+    },
+    {
+      "id": "literasi-budaya-dan-konten",
+      "berkas": "chapters/09-literasi-budaya-dan-konten.md",
+      "alamat": "09-literasi-budaya-dan-konten.html",
+      "judul": "Literasi, budaya, dan konten",
+      "topik": "praktik",
+      "jenis": "riset",
+      "tahap": 9,
+      "uraian": "Perpustakaan, numerasi, budaya lokal, dan kolaborasi isi."
+    },
+    {
+      "id": "olahraga-lomba-dan-kebijakan",
+      "berkas": "chapters/10-olahraga-lomba-dan-kebijakan.md",
+      "alamat": "10-olahraga-lomba-dan-kebijakan.html",
+      "judul": "Olahraga dan kebijakan",
+      "topik": "praktik",
+      "jenis": "riset",
+      "tahap": 10,
+      "uraian": "Perkembangan nonakademik, lomba, dan kebijakan."
+    },
+    {
+      "id": "peta-alur-dan-simulasi",
+      "berkas": "chapters/11-peta-alur-dan-simulasi.md",
+      "alamat": "11-peta-alur-dan-simulasi.html",
+      "judul": "Peta, alur, dan simulasi",
+      "topik": "rancangan",
+      "jenis": "rancangan",
+      "tahap": 11,
+      "uraian": "Peta konsep, alur, dan simulasi keputusan.",
+      "skrip": "cases.js"
+    },
+    {
+      "id": "peta-situs-riset",
+      "berkas": "platforms/12-peta-situs-riset.md",
+      "alamat": "12-peta-situs-riset.html",
+      "judul": "Peta situs yang digunakan untuk riset",
+      "topik": "sumber",
+      "jenis": "indeks",
+      "tahap": 12,
+      "uraian": "Situs yang dirujuk, bagian yang dipelajari, dan bab tempat temuan digunakan."
+    },
+    {
+      "id": "profil-game-digied",
+      "berkas": "platforms/profil-game-digied.md",
+      "alamat": "profil-game-digied.html",
+      "judul": "Game Digital Education",
+      "topik": "sumber",
+      "jenis": "profil",
+      "sumber": "https://game.digitaleducation.id/",
+      "diperiksa": "28 November 2026",
+      "uraian": "Katalog, penggunaan di kelas, dan pembuatan kuis dari soal sendiri."
+    },
+    {
+      "id": "profil-digital-education",
+      "berkas": "platforms/profil-digital-education.md",
+      "alamat": "profil-digital-education.html",
+      "judul": "Digital Education",
+      "topik": "sumber",
+      "jenis": "profil",
+      "sumber": "https://digitaleducation.id/",
+      "diperiksa": "28 November 2026",
+      "uraian": "Program, latihan, alat guru, dan Lab Maya."
+    },
+    {
+      "id": "profil-situntas",
+      "berkas": "platforms/profil-situntas.md",
+      "alamat": "profil-situntas.html",
+      "judul": "SiTuntas",
+      "topik": "sumber",
+      "jenis": "profil",
+      "skrip": "situntas.js",
+      "sumber": "https://situntas.id/",
+      "diperiksa": "29 November 2026",
+      "uraian": "Data Induk, telaah 17 modul, diagram, dan pemeriksaan alur data."
+    },
+    {
+      "id": "profil-jurnale",
+      "berkas": "platforms/profil-jurnale.md",
+      "alamat": "profil-jurnale.html",
+      "judul": "Jurnale",
+      "topik": "sumber",
+      "jenis": "profil",
+      "sumber": "https://jurnale.id/?s=1",
+      "diperiksa": "28 November 2026",
+      "uraian": "Jurnal, presensi, penilaian, paket dan petunjuk supervisi."
+    },
+    {
+      "id": "rincian-permainan",
+      "berkas": "catalog/rincian-permainan.md",
+      "alamat": "rincian-permainan.html",
+      "judul": "Pustaka aktivitas IFP",
+      "topik": "game",
+      "jenis": "profil-game",
+      "skrip": "game-profiles.js",
+      "diperiksa": "29 November 2026",
+      "uraian": "Konsep bernama baku, variasi sumber, alur, ilustrasi, dan bukti belajar dalam satu pustaka."
+    },
+    {
+      "id": "telaah-platform-ifp",
+      "berkas": "catalog/telaah-platform-ifp.md",
+      "alamat": "telaah-platform-ifp.html",
+      "judul": "Telaah platform IFP",
+      "topik": "game",
+      "jenis": "profil",
+      "diperiksa": "29 November 2026",
+      "uraian": "Tujuh platform, metode penggabungan, contoh ilustrasi publik, alur kelas, data, dan peluang SIGRAK."
+    },
+    {
+      "id": "katalog-permainan",
+      "berkas": "catalog/katalog-permainan.md",
+      "alamat": "katalog-permainan.html",
+      "judul": "Indeks Game DigiEd",
+      "topik": "game",
+      "jenis": "katalog",
+      "skrip": "catalog.js",
+      "sumber": "https://game.digitaleducation.id/#game",
+      "diperiksa": "29 November 2026",
+      "uraian": "Lacak 83 judul asal Game DigiEd dan buka profilnya dalam pustaka gabungan."
+    },
+    {
+      "id": "tarik-tambang-matematika",
+      "berkas": "catalog/detail-tarik-tambang-matematika.md",
+      "alamat": "detail-tarik-tambang-matematika.html",
+      "judul": "Tarik Tambang Matematika",
+      "topik": "game",
+      "jenis": "detail",
+      "sumber": "https://game.digitaleducation.id/game-tarik-tambang-matematika/",
+      "diperiksa": "28 November 2026",
+      "uraian": "Alur ronde, skor, waktu, dan versi tanpa layar."
+    },
+    {
+      "id": "kuis-kelas",
+      "berkas": "catalog/detail-kuis-kelas.md",
+      "alamat": "detail-kuis-kelas.html",
+      "judul": "Kuis Kelas",
+      "topik": "game",
+      "jenis": "detail",
+      "sumber": "https://game.digitaleducation.id/game-kuis-kelas/",
+      "diperiksa": "28 November 2026",
+      "uraian": "Persiapan bank soal, validasi berkas, versi sesi, dan tautan berbagi."
+    },
+    {
+      "id": "game-ifp-dan-asesmen",
+      "berkas": "catalog/14-game-ifp-dan-asesmen.md",
+      "alamat": "14-game-ifp-dan-asesmen.html",
+      "judul": "Game IFP dan asesmen",
+      "topik": "game",
+      "jenis": "riset",
+      "tahap": 14,
+      "sumber": "https://game.digitaleducation.id/",
+      "diperiksa": "28 November 2026",
+      "uraian": "Pemetaan materi, keterkaitan CP dan ATP, hasil permainan, serta tujuh contoh untuk SD dan MI."
+    },
+    {
+      "id": "rancangan-bukti-belajar-game",
+      "berkas": "catalog/rancangan-bukti-belajar-game.md",
+      "alamat": "rancangan-bukti-belajar-game.html",
+      "judul": "Dari skor game ke bukti belajar",
+      "topik": "game",
+      "jenis": "rancangan",
+      "skrip": "evidence.js",
+      "uraian": "Alur RPM, simulasi bukti tim dan murid, rekap per TP, dan rencana uji kelas."
+    },
+    {
+      "id": "ksp-kosp-2026",
+      "berkas": "curriculum/13-ksp-kosp-2026.md",
+      "alamat": "13-ksp-kosp-2026.html",
+      "judul": "KSP dan KOSP 2026",
+      "topik": "kurikulum",
+      "jenis": "riset",
+      "tahap": 13,
+      "sumber": "https://repositori.kemendikdasmen.go.id/33288/",
+      "uraian": "Perubahan kebijakan, penyusunan kurikulum SD dan MI, serta pemeriksaan lokal untuk Kudus."
+    },
+    {
+      "id": "inovasi-ksp-2026",
+      "berkas": "curriculum/inovasi-ksp-2026.md",
+      "alamat": "inovasi-ksp-2026.html",
+      "judul": "Inovasi KSP 2026",
+      "topik": "kurikulum",
+      "jenis": "riset",
+      "uraian": "Studi lapangan, enam kandidat inovasi, dan contoh untuk SD serta MI."
+    },
+    {
+      "id": "kosp-terapan-indonesia-2026",
+      "berkas": "curriculum/16-kosp-terapan-indonesia-2026.md",
+      "alamat": "16-kosp-terapan-indonesia-2026.html",
+      "judul": "Inovasi KOSP terapan di Indonesia 2026",
+      "topik": "kurikulum",
+      "jenis": "riset",
+      "tahap": 16,
+      "skrip": "kosp-cases.js",
+      "data_kasus": "data/kasus-kosp-2026.json",
+      "uraian": "Kasus pelaksanaan di SD, MI, dan SMP dengan sumber, filter wilayah, dan opsi adaptasi."
+    },
+    {
+      "id": "indeks-dokumen-kosp-2026",
+      "berkas": "curriculum/indeks-dokumen-kosp-2026.md",
+      "alamat": "indeks-dokumen-kosp-2026.html",
+      "judul": "Indeks dokumen resmi KOSP",
+      "topik": "kurikulum",
+      "jenis": "indeks",
+      "uraian": "Daftar dokumen praktik baik Kemendikdasmen, konteks MI, dan contoh halaman untuk ditelaah."
+    },
+    {
+      "id": "rancangan-ksp-sigrak",
+      "berkas": "curriculum/rancangan-ksp-sigrak.md",
+      "alamat": "rancangan-ksp-sigrak.html",
+      "judul": "Rancangan KSP di SIGRAK",
+      "topik": "kurikulum",
+      "jenis": "rancangan",
+      "uraian": "Alur, pemeriksaan, versi, dan pilot 90 hari untuk KSP dan KOM."
+    },
+    {
+      "id": "panduan-riset-lapangan",
+      "berkas": "fieldwork/15-panduan-riset-lapangan.md",
+      "alamat": "15-panduan-riset-lapangan.html",
+      "judul": "Panduan riset lapangan",
+      "topik": "lapangan",
+      "jenis": "panduan",
+      "tahap": 15,
+      "uraian": "Persiapan, pilihan instrumen dan cara meringkas temuan kunjungan ke SD dan MI."
+    },
+    {
+      "id": "wawancara-guru",
+      "berkas": "fieldwork/wawancara-guru.md",
+      "alamat": "wawancara-guru.html",
+      "judul": "Wawancara guru",
+      "topik": "lapangan",
+      "jenis": "instrumen",
+      "uraian": "Persiapan pelajaran, keputusan di kelas, bukti belajar, dan jurnal."
+    },
+    {
+      "id": "wawancara-berdasarkan-peran",
+      "berkas": "fieldwork/wawancara-berdasarkan-peran.md",
+      "alamat": "wawancara-berdasarkan-peran.html",
+      "judul": "Wawancara berdasarkan peran",
+      "topik": "lapangan",
+      "jenis": "instrumen",
+      "skrip": "interview-checklist.js",
+      "uraian": "Sepuluh jalur wawancara untuk guru kelas 1–6, guru agama, guru PJOK, operator Dapodik, dan bendahara ARKAS."
+    },
+    {
+      "id": "wawancara-pimpinan",
+      "berkas": "fieldwork/wawancara-pimpinan.md",
+      "alamat": "wawancara-pimpinan.html",
+      "judul": "Pimpinan dan pemegang anggaran",
+      "topik": "lapangan",
+      "jenis": "instrumen",
+      "uraian": "Supervisi, target sekolah, penerimaan hasil, serta keputusan pembelian."
+    },
+    {
+      "id": "wawancara-operator",
+      "berkas": "fieldwork/wawancara-operator.md",
+      "alamat": "wawancara-operator.html",
+      "judul": "Wawancara operator",
+      "topik": "lapangan",
+      "jenis": "instrumen",
+      "uraian": "Rekap, penelusuran koreksi, pergantian perangkat, dan serah terima."
+    },
+    {
+      "id": "wawancara-pengawas",
+      "berkas": "fieldwork/wawancara-pengawas.md",
+      "alamat": "wawancara-pengawas.html",
+      "judul": "Wawancara pengawas",
+      "topik": "lapangan",
+      "jenis": "instrumen",
+      "uraian": "Alur pembinaan, tindak lanjut, dan kartu untuk menguji dua model akses."
+    },
+    {
+      "id": "wawancara-tematik",
+      "berkas": "fieldwork/wawancara-tematik.md",
+      "alamat": "wawancara-tematik.html",
+      "judul": "Wawancara tematik",
+      "topik": "lapangan",
+      "jenis": "instrumen",
+      "uraian": "Panduan sesuai tema untuk keluarga, kegiatan sekolah, dan kolaborasi guru."
+    },
+    {
+      "id": "observasi-uji-tugas",
+      "berkas": "fieldwork/observasi-uji-tugas.md",
+      "alamat": "observasi-uji-tugas.html",
+      "judul": "Observasi dan uji tugas",
+      "topik": "lapangan",
+      "jenis": "instrumen",
+      "uraian": "Tiga tugas siap dibacakan, dengan kriteria keluaran dan ukuran yang dicatat."
+    },
+    {
+      "id": "lembar-catatan-lapangan",
+      "berkas": "fieldwork/lembar-catatan-lapangan.md",
+      "alamat": "lembar-catatan-lapangan.html",
+      "judul": "Lembar catatan lapangan",
+      "topik": "lapangan",
+      "jenis": "instrumen",
+      "skrip": "field-notes.js",
+      "uraian": "Isi catatan di browser dan unduh teks, atau cetak lembar untuk dibawa."
+    },
+    {
+      "id": "riwayat-riset",
+      "berkas": "chapters/riwayat-riset.md",
+      "alamat": "riwayat-riset.html",
+      "judul": "Riwayat riset",
+      "jenis": "riwayat"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+.interview-checklist-tools { display: flex; justify-content: space-between; align-items: center; gap: .5rem 1rem; flex-wrap: wrap; color: var(--muted); font-size: .88rem; }
+.interview-checklist-tools button:disabled { color: var(--muted); cursor: default; }
+.interview-checklist-tools + .table-wrap { margin-top: .55rem; }
+#interview-checklist { min-width: 0; }
+#interview-checklist tbody th { width: 52%; color: var(--ink); font-weight: 400; background: transparent; }
+#interview-checklist tbody th a { font-weight: 650; }
+#interview-checklist tbody th small { display: block; margin-top: .18rem; font-size: .84rem; color: var(--muted); }
+#interview-checklist tbody tr:last-child th { border-bottom: 0; }
+.interview-checks { display: flex; align-items: center; flex-wrap: wrap; gap: .2rem .75rem; }
+.interview-checks label { display: inline-flex; align-items: center; gap: .4rem; min-height: 34px; cursor: pointer; white-space: nowrap; }
+.interview-checks input { margin: 0; width: 1rem; height: 1rem; flex: none; accent-color: var(--accent); }
+.interview-checks input:checked + span { color: var(--accent-deep); font-weight: 650; }
+@media (min-width: 1000px) {
+  .interview-checks { display: grid; grid-template-columns: repeat(3, minmax(max-content, 1fr)); justify-items: start; }
+}
+@media (max-width: 540px) {
+  #interview-checklist th, #interview-checklist td { padding-inline: .55rem; }
+  #interview-checklist tbody th { width: 57%; }
+  .interview-checks { flex-direction: column; align-items: flex-start; gap: 0; }
+}
+@media print { .interview-checklist-tools { display: none; } }

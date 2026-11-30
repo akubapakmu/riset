@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>$title · Riset SIGRAK</title>
+  $styles
+  $scripts
+</head>
+<body>
+  <a class="skip" href="#isi">Lewati ke isi laporan</a>
+  <div class="studio-layout">
+    <aside id="sidebar" class="side" aria-label="Navigasi bab" data-slot="sidebar">
+      <div class="sidebar-header" data-slot="sidebar-header">
+        <a class="workspace-link" href="index.html"><span class="book-mark">$book_icon</span><span><strong>SIGRAK</strong><small>Panduan riset SD/MI</small></span></a>
+        <button type="button" class="drawer-close icon-button" id="drawer-close" aria-label="Tutup daftar bab">$close_icon</button>
+      </div>
+      <details id="chapters" open><summary>Daftar bab $fold_icon</summary><nav aria-label="Seluruh laporan">$sidebar</nav></details>
+    </aside>
+    <div class="studio-inset" data-slot="sidebar-inset">
+      <header class="studio-header"><div class="bar" data-slot="card">
+        <div class="mast">
+          <button type="button" class="icon-button" id="desktop-nav" aria-expanded="true" aria-controls="sidebar" title="Tutup daftar bab" aria-label="Tutup daftar bab" data-slot="sidebar-trigger">$sidebar_icon</button>
+          <span class="toolbar-separator" aria-hidden="true" data-slot="separator"></span>
+          <a class="studio-home" href="index.html">$book_icon<span>SIGRAK</span></a>
+          <span class="studio-context">Panduan riset</span>
+        </div>
+        <div class="searchbox">
+          <label class="sr-only" for="search">Cari di panduan</label>$search_icon
+          <input id="search" type="search" placeholder="Cari di panduan" autocomplete="off" aria-controls="results" aria-keyshortcuts="Control+K Meta+K">
+          <kbd aria-hidden="true">Ctrl K</kbd>
+        </div>
+      </div></header>
+      <main id="isi" tabindex="-1">
+        <section id="results" class="results" hidden><h2>Hasil pencarian</h2><p id="count" role="status"></p><ul id="matches"></ul><button id="close-search" type="button">Tutup hasil</button></section>
+        $breadcrumb
+        <div class="reading-grid">
+          <div class="hero"><h1>$title</h1>$intro<div class="actions">$metadata<div class="page-tools">$source<button type="button" id="print">$print_icon Cetak halaman</button></div></div></div>
+          <details class="toc" id="page-outline"><summary>$outline_icon Isi halaman $fold_icon</summary><nav aria-label="Bagian halaman">$toc</nav></details>
+          <div class="reading-body">$start
+            <article>$article</article>$neighbors
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <button type="button" id="backdrop" aria-label="Tutup daftar bab" hidden></button>
+  <nav class="mobilebar" aria-label="Navigasi cepat">
+    <a href="index.html"$home_current>$home_icon<span>Ringkasan</span></a>
+    <button type="button" id="show-nav" aria-expanded="false" aria-controls="sidebar">$menu_icon<span>Daftar bab</span></button>
+    <button type="button" id="find">$search_icon<span>Cari</span></button>
+    <button type="button" id="outline" aria-controls="page-outline" aria-expanded="false">$outline_icon<span>Isi halaman</span></button>
+  </nav>
+</body>
+</html>

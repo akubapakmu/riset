@@ -1,0 +1,12 @@
+# Progres Riset SIGRAK
+
+## 30 November 2026
+
+- Panduan memuat 39 halaman. Pustaka IFP memuat 120 konsep, 1.447 rujukan unik dari tujuh platform, dan 794 lembar kerja. Profil rinci DigiEd tetap tersedia di pustaka.
+- Bagian KOSP memuat 38 praktik dari 23 provinsi dan satu indeks 37 dokumen. Catat perbedaan antara praktik yang terbit, materi rujukan, dan usulan adaptasi.
+- Instrumen lapangan sudah tersedia sebagai panduan per peran, daftar centang wawancara, uji tugas, dan lembar catatan. V-01 masih menunggu contoh kasus dari narasumber.
+- Isi riset dipindah ke `research/`. Templat dan aset ada di `src/site/`. Build memakai Shadcn Studio sebagai acuan tata letak, Hugeicons Free sebagai ikon, dan renderer Python untuk HTML. Keluaran dibuat di `browser/`. Paket referensi desain lokal diabaikan Git.
+- Build lokal memeriksa 4.825 referensi HTML dan 1.040 hasil pencarian. Uji Chrome pada desktop 1920 px dan ponsel 320/390 px mencakup navigasi, pencarian, filter IFP, rute KOSP, centang yang tersimpan, dan unduhan catatan. Akses langsung dari `browser/index.html` juga diuji. Seluruh 39 bab diperiksa pada lebar 320, 390, 1.280, dan 1.920 px untuk memastikan paragraf memenuhi area baca dan halaman tidak meluap mendatar.
+- Wrangler lulus simulasi deploy. Worker lokal diuji pada root, URL bab, pengalihan URL lama, dan 404 untuk dokumen sumber. Peluncuran produksi menunggu langkah di [panduan deploy](DEPLOYMENT.md).
+
+Catat perubahan baru per tanggal beserta hasil pemeriksaan aktual. Riwayat tahapan riset tetap tersedia pada [naskah riwayat](../research/chapters/riwayat-riset.md).
